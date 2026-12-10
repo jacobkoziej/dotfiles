@@ -16,6 +16,7 @@
     udev.packages = with pkgs; [
       glasgow
       openocd-nightly
+      yubikey-personalization
     ];
     xserver.enable = true;
   };
