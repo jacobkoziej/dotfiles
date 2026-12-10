@@ -14,6 +14,7 @@
 
   services = {
     udev.packages = with pkgs; [
+      glasgow
       openocd-nightly
     ];
     xserver.enable = true;

@@ -20,6 +20,7 @@
   services = {
     automatic-timezoned.enable = true;
     udev.packages = with pkgs; [
+      glasgow
       openocd-nightly
       yubikey-personalization
     ];
