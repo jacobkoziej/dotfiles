@@ -15,6 +15,10 @@ in
 {
   services.tailscale = {
     enable = mkDefault true;
+
+    extraDaemonFlags = [
+      "--no-logs-no-support"
+    ];
   };
 
   systemd.services.tailscaled = mkIf cfg.enable {
