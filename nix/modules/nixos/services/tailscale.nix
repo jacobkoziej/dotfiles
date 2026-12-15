@@ -19,6 +19,9 @@ in
     extraDaemonFlags = [
       "--no-logs-no-support"
     ];
+    extraSetFlags = [
+      "--netfilter-mode=nodivert"
+    ];
   };
 
   systemd.services.tailscaled = mkIf cfg.enable {
